@@ -1,0 +1,6 @@
+matrix-nio[e2e]==0.24.0
+ollama==0.2.1
+aiofiles==23.2.1
+aiohttp==3.9.5
+# E2EE extras pulled in by matrix-nio[e2e]:
+#   python-olm, pycryptodome, unpaddedbase64, canonicaljson
